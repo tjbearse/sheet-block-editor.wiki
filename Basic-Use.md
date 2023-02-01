@@ -1,5 +1,5 @@
 ## Representing Formulas as Blocks
-Welcome to the sheet block editor. This page demonstrates the main concepts of the editor. It's key feature is a block based representation of Google Sheet formulas. These blocks can be connected, composed, and edited to make formulas.
+Welcome to the sheet block editor. This page demonstrates the main concepts of the editor. Its key feature is a block based representation of Google Sheet formulas. These blocks can be connected, composed, and edited to make formulas.
 
 <p style="text-align:center">
 <img width="663" alt="blocks representing the formula '=AND(E3 >= WEEKNUM(C4, ), E3 <= WEEKNUM(D4, ))'" src="https://user-images.githubusercontent.com/5686806/214142022-34e73ccb-1b5e-4d51-9bff-3d979b629614.png">
